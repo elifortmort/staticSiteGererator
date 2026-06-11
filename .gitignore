@@ -4,5 +4,3 @@ env/
 ENV/
 
 __pycache__/
-
-public/

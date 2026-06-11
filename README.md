@@ -1,1 +1,2 @@
-# staticSiteGererator
+# staticSiteGenerator
+
